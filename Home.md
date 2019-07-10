@@ -1,1 +1,1 @@
-Welcome to the Tablist-Manager wiki!
+Velkommen til Tablist-Manager wiki!
