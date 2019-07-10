@@ -1,4 +1,4 @@
-mwdvplaceholders:
+Mwdvplaceholders:
 
 	Linje 1:
 		{skript:tablistfarvelinje1}
@@ -12,7 +12,7 @@ mwdvplaceholders:
 		{skript:tablistfarvelinje3}
 		{skript:tablistlinje3}
 
-placeholderapi
+Placeholderapi
 
 	Linje 1:
 		{skript_tablistfarvelinje1}
