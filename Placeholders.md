@@ -1,4 +1,4 @@
-Mwdvplaceholders:
+Mwdvplaceholders
 
 	Linje 1:
 		{skript:tablistfarvelinje1}
