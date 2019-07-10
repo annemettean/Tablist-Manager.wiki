@@ -26,4 +26,4 @@ Placeholderapi
 		{skript_tablistfarvelinje3}
 		{skript_tablistlinje3}
 
-Placeholderapi support addon; https://www.spigotmc.org/resources/papi-skript-expansion.42205/
+Placeholderapi support addon; https://api.extendedclip.com/expansions/skript/
