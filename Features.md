@@ -3,7 +3,7 @@ Features
 	- Custom tablist.
 	- Tablist prefix & suffix system.
 	- Tablist farve kodning
-        - Tablist variable
+	- Tablist variable
 	- API opdatere
 	- Ingame manager 
 	- Menu baseret 
